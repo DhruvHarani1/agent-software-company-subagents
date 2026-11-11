@@ -1,0 +1,9 @@
+.agent-company/
+__pycache__/
+
+.publish-prep/
+dist/
+.env
+.env.*
+*.pyc
+.pytest_cache/
