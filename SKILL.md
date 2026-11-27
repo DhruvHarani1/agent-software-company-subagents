@@ -32,7 +32,7 @@ The CEO makes these decisions autonomously within the user's mandate and any exp
 
 ## Execute through native tools
 
-Read [native runtime](references/native-runtime.md) before dispatch and [worker contracts](references/worker-contracts.md) before briefing.
+Read [native runtime](references/native-runtime.md) before dispatch and [worker contracts](references/worker-contracts.md) before briefing. Tool names below are Codex's `collaboration.*`; for Claude Code and other hosts use the mapping in [host adapters](references/host-adapters.md).
 
 Use [journal inputs](references/journal-inputs.md) for internal product/organization/role records; the user supplies no staffing commands. The journal preserves profile versions and supports retiring/reactivating worker roles without deleting their history.
 

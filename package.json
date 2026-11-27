@@ -1,0 +1,51 @@
+{
+  "name": "agent-software-company-subagents",
+  "version": "1.1.0",
+  "description": "Turn one AI chat into an autonomous software company: a CEO that discovers the product, staffs real native subagents, and gets independent review. One-command skill installer for Claude Code and Codex.",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "agent-skill",
+    "subagents",
+    "multi-agent",
+    "ai-agents",
+    "codex",
+    "orchestration",
+    "ceo",
+    "software-company",
+    "code-review",
+    "llm"
+  ],
+  "homepage": "https://github.com/DhruvHarani1/agent-software-company-subagents#readme",
+  "bugs": "https://github.com/DhruvHarani1/agent-software-company-subagents/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DhruvHarani1/agent-software-company-subagents.git"
+  },
+  "license": "MIT",
+  "author": "DhruvHarani1",
+  "bin": {
+    "agent-software-company": "bin/cli.js",
+    "agent-software-company-subagents": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "VERSION",
+    "references/",
+    "scripts/",
+    "templates/",
+    "examples/",
+    "LICENSE",
+    "!**/__pycache__/",
+    "!**/*.pyc"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js && python3 -B -m unittest discover -s tests",
+    "test:node": "node --test test/*.test.js",
+    "test:python": "python3 -B -m unittest discover -s tests"
+  }
+}
